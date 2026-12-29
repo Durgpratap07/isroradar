@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "http": {
+    "user_agent": "isro-radar/0.1 (personal recruitment monitor; polite rate limit)",
+    "connect_timeout_s": 10,
+    "read_timeout_s": 25,
+    "max_retries": 2,
+    "rate_limit_delay_s": 1.2,
+    "max_detail_pages_per_source": 30,
+    "max_pdfs_per_run": 25,
+    "max_pdf_bytes": 15728640,
+    "respect_robots_txt": true
+  },
+  "sources": [
+    {
+      "id": "isro_current",
+      "name": "ISRO Current Opportunities",
+      "adapter": "isro_current",
+      "url": "https://www.isro.gov.in/CurrentOpportunities.html",
+      "enabled": true,
+      "parser": "requests+bs4+pymupdf",
+      "notes": "Lists centre tabs (ICRB, SAC, VSSC, URSC, etc.) with opening/closing dates and detail page links. Ignore stale 'Open' badges when IST closing date has passed.",
+      "last_inspected": "2026-12-29",
+      "lookback_days_for_details": 180,
+      "fetch_pdfs": true
+    },
+    {
+      "id": "isro_careers",
+      "name": "ISRO Careers Notices",
+      "adapter": "isro_careers",
+      "url": "https://www.isro.gov.in/Careers.html",
+      "enabled": true,
+      "parser": "requests+bs4+pymupdf",
+      "notes": "Latest recruitment notices, revised schedules, answer keys, admit cards, and selection results across centres.",
+      "last_inspected": "2026-12-29",
+      "lookback_days_for_details": 180,
+      "fetch_pdfs": true
+    },
+    {
+      "id": "sac_careers",
+      "name": "SAC Ahmedabad Careers",
+      "adapter": "sac_careers",
+      "url": "https://www.sac.gov.in/careers",
+      "enabled": true,
+      "parser": "requests+bs4+pymupdf",
+      "notes": "Notice list under div.text-justify > p with linked PDFs under /file/career/ and external exam portal notices. Space-containing PDF URLs must be percent-encoded.",
+      "last_inspected": "2026-12-29",
+      "lookback_days_for_details": 180,
+      "fetch_pdfs": true
+    },
+    {
+      "id": "sac_portal",
+      "name": "SAC Application Portal",
+      "adapter": "sac_portal",
+      "url": "https://careers.sac.gov.in/",
+      "enabled": true,
+      "parser": "requests+bs4",
+      "notes": "Confirms live registration windows and application links; separates regular jobs from apprenticeships. Timed out during 2026-12-29 inspection — records unverified status gracefully if unreachable.",
+      "last_inspected": "2026-12-29",
+      "fetch_pdfs": false
+    }
+  ],
+  "expansion_inventory": [
+    {
+      "centre": "VSSC",
+      "name": "Vikram Sarabhai Space Centre",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "URSC",
+      "name": "U R Rao Satellite Centre",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "LPSC",
+      "name": "Liquid Propulsion Systems Centre",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "SDSC SHAR",
+      "name": "Satish Dhawan Space Centre SHAR",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "NRSC",
+      "name": "National Remote Sensing Centre",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "ISTRAC",
+      "name": "ISRO Telemetry, Tracking and Command Network",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "IPRC",
+      "name": "ISRO Propulsion Complex",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "HSFC",
+      "name": "Human Space Flight Centre",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "MCF",
+      "name": "Master Control Facility",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "IISU",
+      "name": "ISRO Inertial Systems Unit",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    },
+    {
+      "centre": "DECU",
+      "name": "Development and Educational Communication Unit",
+      "directory_url": "https://www.isro.gov.in/Careers.html",
+      "verified_url": null,
+      "parser": null,
+      "enabled": false,
+      "last_successful_check": null
+    }
+  ]
+}

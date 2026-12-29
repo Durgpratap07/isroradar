@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isro-radar"
+version = "0.1.0"
+description = "Private ISRO and SAC recruitment monitor with deterministic ECE eligibility rules and Telegram alerts."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

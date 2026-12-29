@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "notes": "Example format for applied_posts.json. Replace with real IDs only after you submit an application.",
+  "applied_post_ids": [
+    "SAC|SAC:01:2026|PC-02",
+    "ISRO:ICRB:01(EMC):2026"
+  ]
+}

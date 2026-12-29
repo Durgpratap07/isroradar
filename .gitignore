@@ -1,0 +1,40 @@
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local monitor state, reports, logs, and downloaded documents
+state/
+data/
+downloads/
+logs/
+reports/
+*.state.json
+state.json
+state.json.bak
+preview_report.*
+*.log
+*.pdf
+
+# Keep synthetic test fixtures if any PDFs are ever checked in
+!tests/fixtures/*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

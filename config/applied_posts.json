@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "notes": "Add exact canonical post IDs (e.g. 'SAC|SAC:01:2026|PC-02') or advertisement IDs (e.g. 'SAC|SAC:01:2026') after you apply. Exam, admit card, interview, shortlist, answer key, and result alerts are suppressed unless listed here.",
+  "applied_post_ids": []
+}

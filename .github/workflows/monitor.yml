@@ -1,0 +1,204 @@
+name: ISRO and SAC Recruitment Monitor
+
+on:
+  schedule:
+    # 08:17, 14:17, and 20:17 IST (UTC+05:30)
+    - cron: "47 2,8,14 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Execution mode"
+        required: true
+        type: choice
+        default: preview
+        options:
+          - preview
+          - test-alert
+          - baseline
+          - scan
+      preview_fingerprint:
+        description: "Reviewed preview fingerprint (required only for baseline)"
+        required: false
+        type: string
+        default: ""
+      allow_rebaseline:
+        description: "Explicitly overwrite an existing baseline (leave false normally)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: isro-radar-state
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: Run Monitor (${{ github.event_name == 'schedule' && 'scan' || inputs.mode }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    # Scheduled runs are disabled unless repository variable MONITOR_ENABLED == 'true'.
+    if: github.event_name == 'workflow_dispatch' || vars.MONITOR_ENABLED == 'true'
+    permissions:
+      contents: read
+    outputs:
+      state_changed: ${{ steps.run.outputs.state_changed }}
+      effective_mode: ${{ steps.run.outputs.effective_mode }}
+
+    steps:
+      - name: Checkout code (main)
+        uses: actions/checkout@v4
+        with:
+          path: repo
+          persist-credentials: false
+
+      - name: Checkout monitor-state branch if it exists
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p state-in
+          AUTH_HEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          if git -C repo -c "http.https://github.com/.extraheader=${AUTH_HEADER}" ls-remote --exit-code --heads origin monitor-state >/dev/null 2>&1; then
+            git -C repo -c "http.https://github.com/.extraheader=${AUTH_HEADER}" fetch --depth 1 origin monitor-state
+            if git -C repo show FETCH_HEAD:state.json > state-in/state.json 2>/dev/null; then
+              echo "Loaded existing state.json from monitor-state."
+            else
+              echo "monitor-state branch exists without state.json."
+            fi
+          else
+            echo "monitor-state branch does not exist yet."
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: repo/requirements.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install --no-input -r repo/requirements.txt
+
+      - name: Determine mode and run monitor
+        id: run
+        working-directory: repo
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ (github.event_name == 'schedule' || inputs.mode == 'test-alert' || inputs.mode == 'scan') && secrets.TELEGRAM_BOT_TOKEN || '' }}
+          TELEGRAM_CHAT_ID: ${{ (github.event_name == 'schedule' || inputs.mode == 'test-alert' || inputs.mode == 'scan') && secrets.TELEGRAM_CHAT_ID || '' }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_FP: ${{ inputs.preview_fingerprint }}
+          INPUT_REBASELINE: ${{ inputs.allow_rebaseline }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "${{ github.workspace }}/state-out"
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            MODE="scan"
+          else
+            MODE="$INPUT_MODE"
+          fi
+          echo "effective_mode=$MODE" >> "$GITHUB_OUTPUT"
+
+          ARGS=(
+            "$MODE"
+            --state-path "${{ github.workspace }}/state-in/state.json"
+            --next-state-path "${{ github.workspace }}/state-out/state.json"
+            --report-path "${{ github.workspace }}/report.md"
+            --github-output "$GITHUB_OUTPUT"
+          )
+
+          if [[ "$MODE" == "baseline" ]]; then
+            if [[ -n "$INPUT_FP" ]]; then
+              ARGS+=(--preview-fingerprint "$INPUT_FP")
+            fi
+            if [[ "$INPUT_REBASELINE" == "true" ]]; then
+              ARGS+=(--allow-rebaseline)
+            fi
+          fi
+
+          python -m isro_radar "${ARGS[@]}"
+
+      - name: Upload next state for state-writing job
+        if: steps.run.outputs.state_changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: next-monitor-state
+          path: state-out/state.json
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Upload private preview/run report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-report
+          path: report.md
+          if-no-files-found: ignore
+          retention-days: 7
+
+  persist-state:
+    name: Persist state.json to monitor-state
+    needs: monitor
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    if: >-
+      needs.monitor.outputs.state_changed == 'true' &&
+      (needs.monitor.outputs.effective_mode == 'baseline' || needs.monitor.outputs.effective_mode == 'scan')
+    # Only this job is granted contents: write.
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download updated state artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: next-monitor-state
+          path: state-out
+
+      - name: Validate state.json before commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -c '
+          import json
+          with open("state-out/state.json", "r", encoding="utf-8") as fh:
+              data = json.load(fh)
+          assert data.get("schema_version") == 1, "Invalid schema_version"
+          assert isinstance(data.get("posts"), dict), "Missing posts map"
+          print("Validated state.json with", len(data["posts"]), "post(s).")
+          '
+
+      - name: Commit and push state.json to monitor-state branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          AUTH_HEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git init state-repo
+          cd state-repo
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git -c "http.https://github.com/.extraheader=${AUTH_HEADER}" ls-remote --exit-code --heads origin monitor-state >/dev/null 2>&1; then
+            git -c "http.https://github.com/.extraheader=${AUTH_HEADER}" fetch --depth 1 origin monitor-state
+            git checkout -B monitor-state FETCH_HEAD
+          else
+            git checkout --orphan monitor-state
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          cp "${{ github.workspace }}/state-out/state.json" state.json
+          git add state.json
+          if git diff --cached --quiet; then
+            echo "state.json unchanged; skipping commit."
+            exit 0
+          fi
+          git commit -m "chore(state): update monitor state [skip ci]"
+          git -c "http.https://github.com/.extraheader=${AUTH_HEADER}" push origin HEAD:refs/heads/monitor-state

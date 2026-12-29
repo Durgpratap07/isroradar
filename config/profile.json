@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "candidate_name": null,
+  "degree": "BE",
+  "branch": "Electronics and Communication Engineering",
+  "branch_aliases": [
+    "electronics and communication",
+    "electronics & communication",
+    "electronics and telecommunication",
+    "electronics & telecommunication",
+    "electronics and comm",
+    "ece",
+    "e&tc",
+    "etc",
+    "ec"
+  ],
+  "graduation_year": 2027,
+  "exact_graduation_date": null,
+  "cgpa": 7.8,
+  "cgpa_scale": 10.0,
+  "experience_years": 0,
+  "is_fresher": true,
+  "has_prior_diploma": true,
+  "diploma_branch": null,
+  "diploma_class": null,
+  "valid_gate_score": null,
+  "gate_paper": null,
+  "preferred_centres": [
+    "SAC"
+  ],
+  "location_scope": "all_india",
+  "alerts": {
+    "enable_diploma_technical_assistant": false,
+    "enable_apprenticeships": false,
+    "enable_failure_warning_after_hours": null
+  }
+}

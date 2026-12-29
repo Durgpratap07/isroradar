@@ -1,0 +1,21 @@
+# Direct dependencies (exact versions installed in Python 3.12 .venv)
+requests==2.34.2
+beautifulsoup4==4.15.0
+pymupdf==2.3
+pytest==9.2.0
+
+# Core transitive dependencies pinned for reproducibility
+certifi==2026.11.20
+charset-normalizer==3.5.3
+colorama==0.4.6; sys_platform == "win32"
+idna==3.22
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.1
+soupsieve==4.1.6
+typing_extensions==4.16.0
+urllib3==2.8.1
+
+# Optional: Playwright is NOT required (all 3 reachable official sites render complete HTML server-side).
+# Only add playwright if a future centre page strictly requires JavaScript rendering.
