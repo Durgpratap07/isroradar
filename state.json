@@ -2,7 +2,7 @@
   "ambiguous_events": {},
   "baseline_fingerprint": "5b70b129f40a5978",
   "created_at_utc": "2026-12-29T17:55:08Z",
-  "last_scan_ist_date": "2027-01-01",
+  "last_scan_ist_date": "2027-01-02",
   "pdf_cache_hashes": {},
   "pending_events": {},
   "posts": {
@@ -28,7 +28,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -46,7 +46,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-04-29)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-04-29)"
       ],
       "source_status_label": null,
       "sources": [
@@ -78,7 +78,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -132,7 +132,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -186,7 +186,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -207,7 +207,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-12-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-12-15)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -239,7 +239,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -257,7 +257,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-02-06)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-02-06)"
       ],
       "source_status_label": null,
       "sources": [
@@ -289,7 +289,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -311,7 +311,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-09-12)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-09-12)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -343,7 +343,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -361,7 +361,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-08-05)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-08-05)"
       ],
       "source_status_label": null,
       "sources": [
@@ -393,7 +393,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "DOS",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -411,7 +411,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-04-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-04-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -443,7 +443,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -461,7 +461,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-04-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-04-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -493,7 +493,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -543,7 +543,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -561,7 +561,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-10-09)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-10-09)"
       ],
       "source_status_label": null,
       "sources": [
@@ -593,7 +593,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -613,7 +613,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-08-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-08-30)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -645,7 +645,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -695,7 +695,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "HSFC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -717,7 +717,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-11-08)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-11-08)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -750,7 +750,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -768,7 +768,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-12-19)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-12-19)"
       ],
       "source_status_label": null,
       "sources": [
@@ -800,7 +800,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -904,7 +904,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -922,7 +922,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-24)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-24)"
       ],
       "source_status_label": null,
       "sources": [
@@ -954,7 +954,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -972,7 +972,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-05-19)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-05-19)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1004,7 +1004,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1022,7 +1022,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-04-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-04-21)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1054,7 +1054,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1072,7 +1072,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-01-09)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-01-09)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1104,7 +1104,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1122,7 +1122,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-06-14)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-06-14)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1154,7 +1154,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -1205,7 +1205,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "interview",
@@ -1274,7 +1274,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1292,7 +1292,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-07-14)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-07-14)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1324,7 +1324,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -1388,7 +1388,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ICRB",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1438,7 +1438,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IIST",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1456,7 +1456,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-01-22)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-01-22)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1488,7 +1488,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IIST",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1538,7 +1538,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IIST",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1556,7 +1556,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-04-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-04-15)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1588,7 +1588,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IN-SPACe",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1606,7 +1606,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-05-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-05-31)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1638,7 +1638,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IN-SPACe",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1656,7 +1656,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-08-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-08-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1688,7 +1688,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IPRC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1706,7 +1706,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-04-24)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-04-24)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1738,7 +1738,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IPRC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -1759,7 +1759,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-10-05)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-10-05)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -1791,7 +1791,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "IPRC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1812,7 +1812,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-10-05)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-10-05)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -1844,7 +1844,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISRO HQ",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1862,7 +1862,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-12-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-12-21)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1894,7 +1894,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISRO HQ",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1912,7 +1912,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-12-28)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-12-28)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1944,7 +1944,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISRO HQ",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -1962,7 +1962,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-01-11)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-01-11)"
       ],
       "source_status_label": null,
       "sources": [
@@ -1994,7 +1994,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISRO",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -2015,7 +2015,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-12-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-12-15)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -2047,7 +2047,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ISRO",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2067,7 +2067,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-10-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-10-31)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -2099,7 +2099,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ISRO",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "unknown",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2149,7 +2149,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ISRO",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "unknown",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2199,7 +2199,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISTRAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2219,7 +2219,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-07-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-07-31)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -2251,7 +2251,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "ISTRAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "admit_card",
@@ -2324,7 +2324,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "ISTRAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2342,7 +2342,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-04-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-04-21)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2374,7 +2374,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2424,7 +2424,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2474,7 +2474,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2492,7 +2492,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-07-22)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-07-22)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2524,7 +2524,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2542,7 +2542,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2574,7 +2574,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2592,7 +2592,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-09-10)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-09-10)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2624,7 +2624,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2642,7 +2642,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-08-26)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-08-26)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2674,7 +2674,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2724,7 +2724,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2742,7 +2742,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-09-06)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-09-06)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2774,7 +2774,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2792,7 +2792,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -2824,7 +2824,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2844,7 +2844,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-09-04)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-09-04)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -2876,7 +2876,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2926,7 +2926,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -2946,7 +2946,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-10-13)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-10-13)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -2979,7 +2979,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3029,7 +3029,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "LPSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3079,7 +3079,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NARL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3097,7 +3097,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-03-01)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-03-01)"
       ],
       "source_status_label": null,
       "sources": [
@@ -3129,7 +3129,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3179,7 +3179,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3199,7 +3199,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-10-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-10-31)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -3231,7 +3231,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3281,7 +3281,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3331,7 +3331,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3381,7 +3381,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3431,7 +3431,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3481,7 +3481,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3531,7 +3531,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3581,7 +3581,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3631,7 +3631,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3681,7 +3681,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3731,7 +3731,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3781,7 +3781,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3831,7 +3831,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3881,7 +3881,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3931,7 +3931,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -3981,7 +3981,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4031,7 +4031,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4049,7 +4049,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-03-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-03-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4081,7 +4081,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4099,7 +4099,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-11-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-11-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4131,7 +4131,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4181,7 +4181,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4231,7 +4231,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4281,7 +4281,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4333,7 +4333,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NESAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "open",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4386,7 +4386,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4436,7 +4436,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4486,7 +4486,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4504,7 +4504,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-05-08)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-05-08)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4536,7 +4536,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4554,7 +4554,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-04-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-04-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4586,7 +4586,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4604,7 +4604,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-02-12)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-02-12)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4636,7 +4636,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4654,7 +4654,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-05-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-05-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4686,7 +4686,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4706,7 +4706,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-08-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-08-21)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -4738,7 +4738,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4756,7 +4756,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-06-02)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-06-02)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4788,7 +4788,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4806,7 +4806,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-04-08)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-04-08)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4838,7 +4838,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4856,7 +4856,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-07-11)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-07-11)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4888,7 +4888,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4938,7 +4938,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -4956,7 +4956,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-09-11)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-09-11)"
       ],
       "source_status_label": null,
       "sources": [
@@ -4988,7 +4988,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5006,7 +5006,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-12-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-12-31)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5038,7 +5038,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NRSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5056,7 +5056,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-11-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-11-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5088,7 +5088,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "NSIL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5109,7 +5109,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-09-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-09-21)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -5141,7 +5141,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "PRL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5159,7 +5159,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-10-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-10-15)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5191,7 +5191,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "PRL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5209,7 +5209,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-06-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-06-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5241,7 +5241,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "PRL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5261,7 +5261,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-08-24)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-08-24)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -5293,7 +5293,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "PRL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5311,7 +5311,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-10-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-10-31)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5343,7 +5343,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "PRL",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5361,7 +5361,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-03-31)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-03-31)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5393,7 +5393,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5443,7 +5443,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": true,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "cancelled",
       "min_cgpa_or_pct": null,
       "notice_type": "cancellation",
@@ -5495,7 +5495,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -5545,7 +5545,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -5597,7 +5597,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -5647,7 +5647,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "admit_card",
@@ -5699,7 +5699,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5749,7 +5749,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5767,7 +5767,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-01-08)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-01-08)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5799,7 +5799,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5817,7 +5817,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-06-16)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-06-16)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5849,7 +5849,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -5901,7 +5901,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5919,7 +5919,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-10-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-10-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -5951,7 +5951,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -5969,7 +5969,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-09-22)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-09-22)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6001,7 +6001,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "shortlist",
@@ -6053,7 +6053,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6073,7 +6073,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-02-12)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-02-12)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6106,7 +6106,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -6156,7 +6156,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "shortlist",
@@ -6209,7 +6209,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "syllabus",
@@ -6263,7 +6263,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "syllabus",
@@ -6317,7 +6317,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6367,7 +6367,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6385,7 +6385,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2020-04-03)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2020-04-03)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6417,7 +6417,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6435,7 +6435,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-07-11)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-07-11)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6467,7 +6467,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": true,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "cancelled",
       "min_cgpa_or_pct": null,
       "notice_type": "cancellation",
@@ -6520,7 +6520,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -6572,7 +6572,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -6624,7 +6624,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6645,7 +6645,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-09-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-09-30)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -6678,7 +6678,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6728,7 +6728,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6746,7 +6746,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-08-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-08-21)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6778,7 +6778,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -6830,7 +6830,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -6848,7 +6848,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-10-13)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-10-13)"
       ],
       "source_status_label": null,
       "sources": [
@@ -6880,7 +6880,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -6932,7 +6932,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "answer_key",
@@ -6984,7 +6984,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -7036,7 +7036,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7088,7 +7088,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "unknown",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7140,7 +7140,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7190,7 +7190,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7208,7 +7208,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-01-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-01-15)"
       ],
       "source_status_label": null,
       "sources": [
@@ -7240,7 +7240,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7292,7 +7292,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7344,7 +7344,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7396,7 +7396,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7448,7 +7448,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7466,7 +7466,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-11-13)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-11-13)"
       ],
       "source_status_label": null,
       "sources": [
@@ -7498,7 +7498,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -7550,7 +7550,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "exam",
@@ -7602,7 +7602,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -7612,7 +7612,7 @@
       "pdf_unreadable": false,
       "pdf_unreadable_reason": null,
       "pdf_urls": [
-        "https://www.sac.gov.in/file/career/RESULT%20FOR%20THE%20POST%20OF%20TECHNICIAN-B%20&%20PHARMACIST-A_PC-10,11,12,13,14,15,16.pdf"
+        "https://www.sac.gov.in/file/career/RESULT%20FOR%20THE%20POST%20OF%20TECHNICIAN-B%20&%20PHARMACIST-A_PC-10,11,12,13,14,15,16%20(1).pdf"
       ],
       "post_code_norm": null,
       "post_code_raw": null,
@@ -7654,7 +7654,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SAC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7704,7 +7704,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7754,7 +7754,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7804,7 +7804,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7822,7 +7822,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2020-03-27)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2020-03-27)"
       ],
       "source_status_label": null,
       "sources": [
@@ -7854,7 +7854,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7872,7 +7872,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-08-28)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-08-28)"
       ],
       "source_status_label": null,
       "sources": [
@@ -7904,7 +7904,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7922,7 +7922,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-03-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-03-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -7954,7 +7954,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -7972,7 +7972,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-09-06)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-09-06)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8004,7 +8004,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8022,7 +8022,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-11-14)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-11-14)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8054,7 +8054,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8104,7 +8104,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8154,7 +8154,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8204,7 +8204,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8222,7 +8222,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-16)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-16)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8254,7 +8254,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8272,7 +8272,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-01-02)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-01-02)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8304,7 +8304,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8324,7 +8324,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-07-17)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-07-17)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -8356,7 +8356,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8406,7 +8406,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8456,7 +8456,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8474,7 +8474,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-07-25)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-07-25)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8506,7 +8506,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8526,7 +8526,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-11-09)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-11-09)"
       ],
       "source_status_label": "Open",
       "sources": [
@@ -8559,7 +8559,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8577,7 +8577,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-08-24)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-08-24)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8609,7 +8609,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8659,7 +8659,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8677,7 +8677,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-11-03)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-11-03)"
       ],
       "source_status_label": null,
       "sources": [
@@ -8709,7 +8709,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8759,7 +8759,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8809,7 +8809,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "SDSC SHAR",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8859,7 +8859,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8909,7 +8909,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -8959,7 +8959,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9009,7 +9009,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9059,7 +9059,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9109,7 +9109,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9159,7 +9159,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9177,7 +9177,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2020-03-06)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2020-03-06)"
       ],
       "source_status_label": null,
       "sources": [
@@ -9209,7 +9209,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9227,7 +9227,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-10-01)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-10-01)"
       ],
       "source_status_label": null,
       "sources": [
@@ -9259,7 +9259,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9277,7 +9277,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-04-20)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-04-20)"
       ],
       "source_status_label": null,
       "sources": [
@@ -9309,7 +9309,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "stage_update",
       "min_cgpa_or_pct": null,
       "notice_type": "result",
@@ -9360,7 +9360,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9380,7 +9380,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-07-11)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-07-11)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -9412,7 +9412,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9432,7 +9432,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-08-28)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-08-28)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -9464,7 +9464,7 @@
       "is_ad_level_summary": false,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "extension",
@@ -9485,7 +9485,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2026-11-13)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2026-11-13)"
       ],
       "source_status_label": "Open / खुला",
       "sources": [
@@ -9518,7 +9518,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "URSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9536,7 +9536,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-03-01)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-03-01)"
       ],
       "source_status_label": null,
       "sources": [
@@ -9568,7 +9568,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "unknown",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9620,7 +9620,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9670,7 +9670,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9720,7 +9720,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9770,7 +9770,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9820,7 +9820,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9870,7 +9870,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9920,7 +9920,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -9970,7 +9970,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10020,7 +10020,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10070,7 +10070,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10120,7 +10120,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10170,7 +10170,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10220,7 +10220,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10270,7 +10270,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10320,7 +10320,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10370,7 +10370,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10388,7 +10388,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-04-05)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-04-05)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10420,7 +10420,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10438,7 +10438,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-04-07)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-04-07)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10470,7 +10470,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10488,7 +10488,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2021-07-19)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2021-07-19)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10520,7 +10520,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10538,7 +10538,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2022-08-08)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2022-08-08)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10570,7 +10570,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10588,7 +10588,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-01-23)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-01-23)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10620,7 +10620,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10638,7 +10638,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-16)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-16)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10670,7 +10670,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10688,7 +10688,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-05-18)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-05-18)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10720,7 +10720,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10738,7 +10738,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-08-14)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-08-14)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10770,7 +10770,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10788,7 +10788,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-08-14)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-08-14)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10820,7 +10820,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10838,7 +10838,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-07-21)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-07-21)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10870,7 +10870,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10888,7 +10888,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2023-11-27)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2023-11-27)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10920,7 +10920,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10938,7 +10938,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-01-30)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-01-30)"
       ],
       "source_status_label": null,
       "sources": [
@@ -10970,7 +10970,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -10988,7 +10988,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2024-05-05)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2024-05-05)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11020,7 +11020,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -11038,7 +11038,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-04-09)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-04-09)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11070,7 +11070,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -11088,7 +11088,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-04-15)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-04-15)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11120,7 +11120,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -11138,7 +11138,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-04-02)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-04-02)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11170,7 +11170,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -11188,7 +11188,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-06-16)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-06-16)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11220,7 +11220,7 @@
       "is_ad_level_summary": true,
       "is_cancelled": false,
       "issuing_body": "VSSC",
-      "last_seen_utc": "2027-01-01T10:15:30Z",
+      "last_seen_utc": "2027-01-01T21:29:04Z",
       "lifecycle_phase": "closed",
       "min_cgpa_or_pct": null,
       "notice_type": "announcement",
@@ -11238,7 +11238,7 @@
       "review_flags": [],
       "role_summary": null,
       "skip_reasons": [
-        "Expired/closed as of IST date 2027-01-01 (closing_date=2025-06-18)"
+        "Expired/closed as of IST date 2027-01-02 (closing_date=2025-06-18)"
       ],
       "source_status_label": null,
       "sources": [
@@ -11253,12 +11253,12 @@
   "sent_events": {},
   "sources": {
     "isro_careers": {
-      "checked_at_utc": "2027-01-01T10:15:30Z",
+      "checked_at_utc": "2027-01-01T21:29:04Z",
       "consecutive_failures": 0,
       "error": null,
       "first_failure_utc": null,
       "item_count": 34,
-      "last_success_utc": "2027-01-01T10:15:30Z",
+      "last_success_utc": "2027-01-01T21:29:04Z",
       "preserved_previous": false,
       "robots_note": "robots_http_404",
       "source_id": "isro_careers",
@@ -11266,12 +11266,12 @@
       "url": "https://www.isro.gov.in/Careers.html"
     },
     "isro_current": {
-      "checked_at_utc": "2027-01-01T10:15:30Z",
+      "checked_at_utc": "2027-01-01T21:29:04Z",
       "consecutive_failures": 0,
       "error": null,
       "first_failure_utc": null,
       "item_count": 199,
-      "last_success_utc": "2027-01-01T10:15:30Z",
+      "last_success_utc": "2027-01-01T21:29:04Z",
       "preserved_previous": false,
       "robots_note": "robots_http_404",
       "source_id": "isro_current",
@@ -11279,22 +11279,22 @@
       "url": "https://www.isro.gov.in/CurrentOpportunities.html"
     },
     "sac_careers": {
-      "checked_at_utc": "2027-01-01T10:15:30Z",
+      "checked_at_utc": "2027-01-01T21:29:04Z",
       "consecutive_failures": 0,
       "error": null,
       "first_failure_utc": null,
       "item_count": 31,
-      "last_success_utc": "2027-01-01T10:15:30Z",
+      "last_success_utc": "2027-01-01T21:29:04Z",
       "preserved_previous": false,
-      "robots_note": "robots_http_500",
+      "robots_note": "robots_unreachable:ReadTimeout",
       "source_id": "sac_careers",
       "status": "ok",
       "url": "https://www.sac.gov.in/careers"
     },
     "sac_portal": {
-      "checked_at_utc": "2027-01-01T10:17:03Z",
-      "consecutive_failures": 8,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sac.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sac.gov.in', port=443) at 0x7fbb79134920>, 'Connection to careers.sac.gov.in timed out. (connect timeout=10.0)'))",
+      "checked_at_utc": "2027-01-01T21:31:07Z",
+      "consecutive_failures": 9,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sac.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sac.gov.in', port=443) at 0x7fe539f34800>, 'Connection to careers.sac.gov.in timed out. (connect timeout=10.0)'))",
       "first_failure_utc": "2026-12-29T17:55:08Z",
       "item_count": 0,
       "last_success_utc": null,
@@ -11305,5 +11305,5 @@
       "url": "https://careers.sac.gov.in/"
     }
   },
-  "updated_at_utc": "2027-01-01T10:15:30Z"
+  "updated_at_utc": "2027-01-01T21:29:04Z"
 }
